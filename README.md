@@ -10,7 +10,7 @@ What it is:
 Due to the time crunch when implementing, some refactoring should probably be done, most importantly:
 1. Getting rid of hardcoded color values in some UI Fragments
 2. Cleaning up TODO comments and adding proper documentation
-3. Adding a rigorous test suite to make testing scalable
+3. Adding unit/integration tests
 4. Cleaning up some confusing logic on what to reset and why. (Done in documentations.)
 
 Possible improvements and additions:
